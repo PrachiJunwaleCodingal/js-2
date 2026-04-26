@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Act4- Class Static Methods</title>
+</head>
+
+<body>
+    <h2>Class Static Methods</h2>
+
+    <p id="r1"></p>
+    <p id="r2"></p>
+    <p id="r3"></p>
+    <script>
+        class Person {
+            constructor(n) {
+                this.name = n;
+            }
+            static hello() {
+                return "Hello Everyone";
+            }
+            static intro(obj) {
+                return "Welcome " + obj.name;
+            }
+
+        }
+        objperson1 = new Person("Prachi");
+        objperson2 = new Person("Pihu");
+        //static method uses classname to call(NOT using objects)
+        document.getElementById("r1").innerHTML = Person.hello();
+        document.getElementById("r2").innerHTML = Person.intro(objperson1);
+        document.getElementById("r3").innerHTML = Person.intro(objperson2);
+    </script>
+</body>
+
+</html>
